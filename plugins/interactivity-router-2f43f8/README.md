@@ -25,7 +25,7 @@ This example contains:
 
 Check the following resources for more info about the Interactivity API:
 
--   [Interactivity API docs](https://github.com/WordPress/gutenberg/tree/trunk/packages/interactivity/docs)
+-   [Interactivity API docs](https://github.com/WordPress/gutenberg/tree/trunk/docs/reference-guides/interactivity-api)
 -   [Interactivity API Examples](https://wordpress.github.io/block-development-examples?tags=interactivity-api&operator=isAny)
 -   [“Interactivity API” category](https://github.com/WordPress/gutenberg/discussions/categories/interactivity-api) in Gutenberg repo discussions
 
